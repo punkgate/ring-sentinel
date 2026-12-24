@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Generated data (re-create with `python -m ring_sentinel sim/features`)
+data/
+*.parquet
+
+# Ad-hoc experiment outputs (the published run lives in reports/)
+reports/dev_seed_*/
+reports/scratch*/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
